@@ -113,9 +113,11 @@ export default function page() {
             {/* Clarification note */}
             <div className="px-5 py-4 rounded-2xl bg-white/3 border border-white/6 text-sm text-[#9ea3aa]">
               <span className="text-[#f4f5f6] font-medium">Important:</span>{" "}
-              Host parents are{" "}
+              {/* Host parents are{" "}
               <span className="font-bold text-white/70">not</span> expected to
-              provide financial support.
+              provide financial support. */}
+              Host parents are{" "}
+              <span className="font-bold text-white/70">not</span> compelled to provide financial support; they should however free to do so if having the means. In addition, as may be required, they are to please guide the Host child(ren) to official and legitimate channels of support in the Chapel eg Chapel Welfare fund for Students, Women's Fellowship purse, Chapel Societies, or individuals (including the host parents themselves) of favourable disposition. They may also guide the host child to access support from students Welfare programs of the University eg students work study scheme. They may also link the host child(ren) with individuals or organisations that offer part time jobs that will not hinder their academic performance. 
             </div>
 
             <ul className="space-y-5">

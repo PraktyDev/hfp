@@ -59,13 +59,13 @@ export default function Footer() {
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-white/50 shrink-0" />
                 <a href="mailto:info@chapelui.com" className="text-[#9ea3aa] text-[14px] font-light hover:text-white transition-colors duration-200">
-                  contact@chapelui.org
+                  contact@hostfamilyproject.com
                 </a>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-white/50 shrink-0" />
-                <a href="tel:+2340000000000" className="text-[#9ea3aa] text-[14px] font-light hover:text-white transition-colors duration-200">
-                  +234 (0) 123 456 7890
+                <a href="tel:+2348033272111" className="text-[#9ea3aa] text-[14px] font-light hover:text-white transition-colors duration-200">
+                  +234 803 327 2111
                 </a>
               </div>
             </div>
